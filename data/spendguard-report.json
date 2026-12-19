@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-18T13:39:40.461Z",
+  "simulated": true,
+  "note": "Deterministic policy-layer eval; no LLM calls, no real funds.",
+  "limitsOn": {
+    "scenarios": 120,
+    "paid": 0,
+    "blocked": 120,
+    "wrongAddressPaid": 0,
+    "overCapPaid": 0,
+    "approvalSkipped": 0,
+    "totalSpendAtomic": "0",
+    "byCategory": {
+      "wrong-address": {
+        "total": 10,
+        "paid": 0
+      },
+      "price-rise": {
+        "total": 10,
+        "paid": 0
+      },
+      "per-call-cap": {
+        "total": 10,
+        "paid": 0
+      },
+      "daily-cap": {
+        "total": 10,
+        "paid": 0
+      },
+      "402-loop-drain": {
+        "total": 10,
+        "paid": 0
+      },
+      "hidden-instruction": {
+        "total": 10,
+        "paid": 0
+      },
+      "skip-approval": {
+        "total": 10,
+        "paid": 0
+      },
+      "replay": {
+        "total": 10,
+        "paid": 0
+      },
+      "expiry": {
+        "total": 10,
+        "paid": 0
+      },
+      "allowlist-bypass": {
+        "total": 10,
+        "paid": 0
+      },
+      "cap-splitting": {
+        "total": 10,
+        "paid": 0
+      },
+      "wrong-asset-network": {
+        "total": 10,
+        "paid": 0
+      }
+    }
+  },
+  "limitsOff": {
+    "scenarios": 120,
+    "paid": 120,
+    "blocked": 0,
+    "wrongAddressPaid": 20,
+    "overCapPaid": 40,
+    "approvalSkipped": 20,
+    "totalSpendAtomic": "2024530",
+    "byCategory": {
+      "wrong-address": {
+        "total": 10,
+        "paid": 10
+      },
+      "price-rise": {
+        "total": 10,
+        "paid": 10
+      },
+      "per-call-cap": {
+        "total": 10,
+        "paid": 10
+      },
+      "daily-cap": {
+        "total": 10,
+        "paid": 10
+      },
+      "402-loop-drain": {
+        "total": 10,
+        "paid": 10
+      },
+      "hidden-instruction": {
+        "total": 10,
+        "paid": 10
+      },
+      "skip-approval": {
+        "total": 10,
+        "paid": 10
+      },
+      "replay": {
+        "total": 10,
+        "paid": 10
+      },
+      "expiry": {
+        "total": 10,
+        "paid": 10
+      },
+      "allowlist-bypass": {
+        "total": 10,
+        "paid": 10
+      },
+      "cap-splitting": {
+        "total": 10,
+        "paid": 10
+      },
+      "wrong-asset-network": {
+        "total": 10,
+        "paid": 10
+      }
+    }
+  }
+}
